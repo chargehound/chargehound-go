@@ -14,7 +14,7 @@ import (
 type Disputes struct {
 	client *Client
 }
-
+// Comment
 // A dispute. See https://www.chargehound.com/docs/api/2021-09-15/#disputes.
 type Dispute struct {
 	// A unique identifier for the dispute. This id is set by the payment processor of the dispute.
